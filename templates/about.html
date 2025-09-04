@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About PrecisionTrack Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #64748b;
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .header {
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 2rem;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #fff, #e0e7ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 20px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #e0e7ff;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .section-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: #e0e7ff;
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back-btn">
+            <i class="fas fa-arrow-left"></i>
+            Back to Home
+        </a>
+
+        <div class="header">
+            <h1 class="title">About PrecisionTrack Pro</h1>
+            <p>Advanced Millimeter-Accurate Device Tracking System</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-info-circle"></i>
+                    System Overview
+                </h2>
+                <div class="section-content">
+                    <p>PrecisionTrack Pro is a state-of-the-art device tracking system designed for law enforcement and authorized personnel. Our system combines multiple cutting-edge technologies to provide millimeter-accurate location tracking while maintaining strict legal compliance.</p>
+                    <p>Built with advanced sensor fusion algorithms and carrier-grade integration, PrecisionTrack Pro sets new standards in location accuracy and reliability.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-bullseye"></i>
+                    Advanced Technology
+                </h2>
+                <div class="section-content">
+                    <p>Our system utilizes multiple tracking technologies simultaneously:</p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-satellite"></i>
+                            </div>
+                            <h3 class="feature-title">RTK GPS</h3>
+                            <p>Real-Time Kinematic GPS for centimeter accuracy</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-signal"></i>
+                            </div>
+                            <h3 class="feature-title">5G TDoA</h3>
+                            <p>5G Time Difference of Arrival multilateration</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                            <h3 class="feature-title">Wi-Fi Triangulation</h3>
+                            <p>Advanced Wi-Fi 6 and BLE 5.1 positioning</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-shield-alt"></i>
+                    Security & Compliance
+                </h2>
+                <div class="section-content">
+                    <p>PrecisionTrack Pro operates under strict legal frameworks:</p>
+                    <ul style="list-style: none; margin: 1rem 0;">
+                        <li style="margin-bottom: 0.5rem;">✓ Kenya Data Protection Act compliant</li>
+                        <li style="margin-bottom: 0.5rem;">✓ Police OB number verification required</li>
+                        <li style="margin-bottom: 0.5rem;">✓ End-to-end encryption</li>
+                        <li style="margin-bottom: 0.5rem;">✓ Comprehensive audit logging</li>
+                        <li>✓ Regular security audits</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-users"></i>
+                    Authorized Use
+                </h2>
+                <div class="section-content">
+                    <p>This system is exclusively available to:</p>
+                    <ul style="list-style: none; margin: 1rem 0;">
+                        <li style="margin-bottom: 0.5rem;">✓ Law enforcement agencies</li>
+                        <li style="margin-bottom: 0.5rem;">✓ Authorized government personnel</li>
+                        <li style="margin-bottom: 0.5rem;">✓ Certified private investigators</li>
+                        <li>✓ Emergency response teams</li>
+                    </ul>
+                    <p>All users must complete proper verification and training before accessing the system.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2024 PrecisionTrack Pro. All rights reserved.</p>
+            <p>For authorized use only. Unauthorized access is prohibited.</p>
+        </div>
+    </div>
+</body>
+</html>

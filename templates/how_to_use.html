@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Use - PrecisionTrack Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #64748b;
+            --dark: #1e293b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 2rem;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .header {
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #fff, #e0e7ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 20px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .step {
+            margin-bottom: 2.5rem;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .step-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .step-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #e0e7ff;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .step-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        .step-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+
+        .step-list li {
+            margin-bottom: 0.75rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .step-list li:before {
+            content: '✓';
+            color: var(--primary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .note {
+            background: rgba(245, 158, 11, 0.1);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+
+        .note-title {
+            color: #fef3c7;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back-btn">
+            <i class="fas fa-arrow-left"></i>
+            Back to Home
+        </a>
+
+        <div class="header">
+            <h1 class="title">How to Use</h1>
+            <p>Step-by-Step Guide to PrecisionTrack Pro</p>
+        </div>
+
+        <div class="content">
+            <div class="step">
+                <div class="step-number">01</div>
+                <h2 class="step-title">
+                    <i class="fas fa-clipboard-check"></i>
+                    Obtain Police OB Number
+                </h2>
+                <div class="step-content">
+                    <p>Before using the system, you must obtain a valid police OB number:</p>
+                    <ul class="step-list">
+                        <li>Visit your local police station</li>
+                        <li>File a formal report for the missing device</li>
+                        <li>Obtain the OB number in format: XX/XX/XX/XX</li>
+                        <li>Ensure the OB number is current (not older than 2 years)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h2 class="step-title">
+                    <i class="fas fa-shield-alt"></i>
+                    Police Verification
+                </h2>
+                <div class="step-content">
+                    <p>Complete the police verification process:</p>
+                    <ul class="step-list">
+                        <li>Navigate to the tracking interface</li>
+                        <li>Enter your OB number in the required format</li>
+                        <li>Provide the issuing police station information</li>
+                        <li>Upload supporting documentation if available</li>
+                        <li>Submit for verification</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h2 class="step-title">
+                    <i class="fas fa-location-crosshairs"></i>
+                    Device Tracking
+                </h2>
+                <div class="step-content">
+                    <p>Once verified, you can track devices:</p>
+                    <ul class="step-list">
+                        <li>Enter at least one identifier:
+                            <ul class="step-list">
+                                <li>Phone number (required for precise tracking)</li>
+                                <li>Email address associated with the device</li>
+                                <li>IMEI or serial number</li>
+                            </ul>
+                        </li>
+                        <li>Choose tracking method:
+                            <ul class="step-list">
+                                <li>Standard tracking (general location)</li>
+                                <li>Ultra-precise tracking (millimeter accuracy)</li>
+                            </ul>
+                        </li>
+                        <li>Initiate the tracking process</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">04</div>
+                <h2 class="step-title">
+                    <i class="fas fa-map-marked-alt"></i>
+                    Results Interpretation
+                </h2>
+                <div class="step-content">
+                    <p>Understand the tracking results:</p>
+                    <ul class="step-list">
+                        <li>View coordinates on interactive map</li>
+                        <li>Check accuracy measurement (in millimeters)</li>
+                        <li>Review confidence level of the location</li>
+                        <li>Examine which tracking methods were used</li>
+                        <li>Save or export results for official reports</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">05</div>
+                <h2 class="step-title">
+                    <i class="fas fa-bell"></i>
+                    Emergency Features
+                </h2>
+                <div class="step-content">
+                    <p>Utilize emergency features when needed:</p>
+                    <ul class="step-list">
+                        <li>Send emergency alerts to the device</li>
+                        <li>Use admin emergency tracking (no OB required)</li>
+                        <li>Access rapid response mode</li>
+                        <li>Generate emergency reports</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="note">
+                <h3 class="note-title">
+                    <i class="fas fa-lightbulb"></i>
+                    Pro Tips
+                </h3>
+                <ul class="step-list">
+                    <li>Always verify OB numbers before tracking</li>
+                    <li>Use ultra-precise tracking for critical operations</li>
+                    <li>Keep detailed records for legal compliance</li>
+                    <li>Regularly update your training and certification</li>
+                    <li>Report any system issues immediately</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2024 PrecisionTrack Pro. All rights reserved.</p>
+            <p>For authorized use only. Complete training required before system access.</p>
+        </div>
+    </div>
+</body>
+</html>

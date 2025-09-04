@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - PrecisionTrack Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #64748b;
+            --dark: #1e293b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 2rem;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .header {
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #fff, #e0e7ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 20px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .contact-icon {
+            font-size: 3rem;
+            color: #e0e7ff;
+            margin-bottom: 1rem;
+        }
+
+        .contact-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #e0e7ff;
+        }
+
+        .contact-info {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .emergency {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .emergency-title {
+            color: #fecaca;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .emergency-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .hours {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+
+        .hours-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #e0e7ff;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 2rem 1rem;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back-btn">
+            <i class="fas fa-arrow-left"></i>
+            Back to Home
+        </a>
+
+        <div class="header">
+            <h1 class="title">Contact Support</h1>
+            <p>Get Help with PrecisionTrack Pro</p>
+        </div>
+
+        <div class="content">
+            <div class="emergency">
+                <h2 class="emergency-title">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Emergency Contact
+                </h2>
+                <div class="emergency-content">
+                    <p>For immediate assistance with critical operations:</p>
+                    <p style="font-size: 1.3rem; font-weight: 600; margin: 1rem 0;">
+                        <i class="fas fa-phone"></i> Emergency Hotline: 999
+                    </p>
+                    <p>Available 24/7 for law enforcement emergencies</p>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="contact-title">Technical Support</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +254 700 123 456</p>
+                        <p><i class="fas fa-envelope"></i> support@precisiontrack.co.ke</p>
+                        <p><i class="fas fa-clock"></i> 24/7 Support</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="contact-title">Security Team</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +254 700 654 321</p>
+                        <p><i class="fas fa-envelope"></i> security@precisiontrack.co.ke</p>
+                        <p><i class="fas fa-lock"></i> Encrypted Communications</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="contact-title">Training Department</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +254 700 789 012</p>
+                        <p><i class="fas fa-envelope"></i> training@precisiontrack.co.ke</p>
+                        <p><i class="fas fa-calendar"></i> Scheduled Sessions</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hours">
+                <h3 class="hours-title">
+                    <i class="fas fa-clock"></i>
+                    Operating Hours
+                </h3>
+                <div class="contact-info">
+                    <p><strong>Technical Support:</strong> 24/7</p>
+                    <p><strong>Administrative Office:</strong> Mon-Fri, 8:00 AM - 5:00 PM</p>
+                    <p><strong>Training Sessions:</strong> By appointment</p>
+                    <p><strong>Emergency Response:</strong> Always available</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3 class="contact-title">Headquarters</h3>
+                <div class="contact-info">
+                    <p>PrecisionTrack Pro Headquarters</p>
+                    <p>Nairobi Security Complex</p>
+                    <p>Mombasa Road, Nairobi</p>
+                    <p>P.O. Box 12345-00100</p>
+                    <p>Nairobi, Kenya</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2024 PrecisionTrack Pro. All rights reserved.</p>
+            <p>For authorized use only. All communications are monitored and logged.</p>
+        </div>
+    </div>
+</body>
+</html>
